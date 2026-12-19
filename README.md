@@ -1,55 +1,45 @@
-# Car Price Prediction
+# Used Car Price Prediction
 
-Proyecto de aprendizaje automático para analizar y estimar el precio de vehículos usados mediante modelos de regresión.
+A Machine Learning project focused on predicting the market prices of used vehicles through regression algorithms, feature selection techniques, and an interactive prediction simulator.
 
-## Estructura del repositorio
+## 1. Project Overview
 
-```text
-car-price-prediction/
-├── data/
-│   ├── raw/
-│   │   └── used_car.csv
-│   └── processed/
-├── docs/
-│   └── Project_Overview.pptx
-├── notebooks/
-│   └── Car_Price_Prediction.ipynb
-├── reports/
-│   └── figures/
-├── src/
-├── .gitignore
-├── README.md
-└── requirements.txt
-```
+Estimating the market value of a used vehicle is a challenging task because its price depends on multiple factors, including brand, model, manufacturing year, mileage, engine specifications, transmission, fuel type, vehicle condition, and geographic location.
 
-## Contenido
+This project aims to develop a predictive model capable of estimating used car prices based on historical vehicle listings and their characteristics.
 
-- **notebooks/**: notebook principal con la exploración, preparación de datos, selección de características, entrenamiento y evaluación de modelos.
-- **data/raw/**: conjunto de datos original utilizado por el notebook.
-- **data/processed/**: reservado para datos transformados o resultados intermedios.
-- **reports/figures/**: espacio para guardar las visualizaciones generadas.
-- **docs/**: presentación de apoyo del proyecto.
-- **src/**: espacio para módulos de código reutilizables.
+The solution follows an end-to-end Machine Learning workflow, covering data exploration, preprocessing, feature selection, model training, hyperparameter optimization, performance evaluation, and interactive price prediction.
 
-## Cómo ejecutar el proyecto
+## 2. Business Problem
 
-1. Clona este repositorio.
-2. Crea y activa un entorno virtual de Python.
-3. Instala las dependencias:
+In the used car market, determining an appropriate selling price is essential for both buyers and sellers.
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+Overpricing may reduce the likelihood of selling a vehicle, while underpricing can result in financial losses. Traditional price estimation methods may also be subjective and inconsistent.
 
-4. Abre `notebooks/Car_Price_Prediction.ipynb` desde la carpeta raíz del repositorio.
-5. Ejecuta las celdas en orden.
+This project addresses this problem by applying Machine Learning regression techniques to identify patterns in historical vehicle data and generate data-driven price estimates.
 
-El notebook busca el archivo `used_car.csv` en `data/raw/`, además de contemplar rutas alternativas de Google Colab.
+## 3. Dataset Description
 
-## Tecnologías
+The dataset contains **60,000 records and 33 variables**, representing used vehicle listings from Malaysia.
 
-Python, Pandas, NumPy, Matplotlib, Seaborn y Scikit-learn.
+The main variables include:
 
-## Nota sobre los datos
+| Category | Variables |
+|---|---|
+| Vehicle identification | Brand, model, body type |
+| Technical specifications | Engine displacement, power, fuel type, gearbox |
+| Vehicle condition | Mileage, vehicle age, repair damage status |
+| Listing information | Seller type, offer type, registration date |
+| Geographic information | State, region code |
+| Target variable | `price` |
 
-El archivo de datos se incluye en `data/raw/` para permitir la ejecución del proyecto. Antes de publicar el repositorio como público, verifica que los términos de uso de la fuente original permitan redistribuir el conjunto de datos.
+The target variable is `price`, which represents the vehicle's listed selling price.
+
+## 4. Project Methodology
+
+The project follows a structured Machine Learning pipeline:
+
+1. **Data Loading and Initial Inspection:** Dataset structure, variable types, missing values, and duplicates are examined.
+2. **Exploratory Data Analysis (EDA):** Price distributions and relationships between vehicle characteristics and selling prices are analyzed.
+3. **Data Preprocessing:** Numerical and categorical variables are prepared using appropriate transformation techniques.
+4. **Data Splitting:**
