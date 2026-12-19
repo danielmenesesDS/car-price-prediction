@@ -120,7 +120,7 @@ The simulator then displays the estimated selling price.
 
 ### Simulator Preview
 
-![Interactive Used Car Price Prediction Simulator](reports/simulation.png)
+![Interactive Used Car Price Prediction Simulator](reports/figures/simulation.png)
 
 ## 8. Technologies and Libraries
 
@@ -152,8 +152,8 @@ car-price-prediction/
 │   └── Car_Price_Prediction.ipynb
 │
 ├── reports/
-│   ├── figures/
-│   └── simulation.png
+│   └── figures/
+│       └── simulation.png
 │
 ├── src/
 │
